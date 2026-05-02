@@ -1,0 +1,32 @@
+[
+  {
+    "id": "73c6f8a4-ea84-4f5c-8971-6c489234311e",
+    "full_name": "Grill Chicken",
+    "role": "restaurant"
+  },
+  {
+    "id": "48b1760c-4a97-43a4-9a9c-7dadef79340d",
+    "full_name": "Sarvesh",
+    "role": "ngo"
+  },
+  {
+    "id": "8451fec1-b34c-40c1-be15-a11ece33a716",
+    "full_name": "Rottu Kadai",
+    "role": "restaurant"
+  },
+  {
+    "id": "2eda8461-553e-493b-b3d5-07118373f710",
+    "full_name": "Sarvesh H S",
+    "role": "ngo"
+  },
+  {
+    "id": "2d5644b3-897f-4f16-ac18-6ceb70d55927",
+    "full_name": "VENGADESAN",
+    "role": "ngo"
+  },
+  {
+    "id": "631ba87a-b853-4f9f-9fac-c417348af048",
+    "full_name": "Ratnesh",
+    "role": "ngo"
+  }
+]
